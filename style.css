@@ -121,8 +121,33 @@ main {
   color: #1f3a93;
 }
 
+/* Footer */
+.footer {
+  background: #1f3a93;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
 /* Responsive Design */
 @media (max-width: 600px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
 
   .hero h1 {
     font-size: 28px;
